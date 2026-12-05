@@ -164,7 +164,8 @@ Step 10: Complete the Model
 
 ## OUTPUT
 
-<img width="1907" height="832" alt="Screenshot 2026-11-22 083355" src="https://github.com/user-attachments/assets/86673c02-4d1c-41e8-945f-2ca89259b683" />
+<img width="952" height="587" alt="Screenshot 2026-11-13 180127" src="https://github.com/user-attachments/assets/904ff1ca-f9c5-4d5e-ac22-40640517f487" />
+
 <img width="920" height="648" alt="Screenshot 2026-11-13 180223" src="https://github.com/user-attachments/assets/189d7b18-bdd2-416f-81ca-ec74c78734dd" />
 
 
