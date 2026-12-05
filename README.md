@@ -11,36 +11,135 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+Step 1: 
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+1. Open Autodesk Fusion 360.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Click on New Design to create a new file.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+<img width="752" height="470" alt="image" src="https://github.com/user-attachments/assets/ab3c6a83-5313-4c38-babd-200dd98a8ccc" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
 
-7.	Use extrude option to convert 3D model from sketch
+Step 2: Create a New Sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+1.Click on the Create Sketch option.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+2.Select the Front  Plane to start the drawing.
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
-## OUTPUT:
+
+
+
+Step 3: Draw the Outer Shape
+
+1.Select the Line tool and draw the main rectangular portion.
+
+2.Use the Arc tool to draw the rounded end.
+
+3.Set the height as 32 mm and the rounded portion radius as 16 mm.
+
+4.Set the total length as 52 mm.
+
+
+
+
+
+Step 4: Draw the Hole
+
+1.Select the Circle tool.
+
+2.Draw a circle at the centre of the rounded portion.
+
+3.Set the circle diameter to 18 mm.
+
+
+
+
+
+Step 5: Extrude the Sketch
+
+1.Click on Finish Sketch.
+
+2.Select the Extrude command.
+
+3.Select the outer profile and give an extrusion distance of 40 mm.
+
+4.Click OK to create the 3D body.
+
+
+
+
+
+
+Step 6: Create the Middle Slot
+
+1.Select the top face of the model.
+
+2.Click on Create Sketch.
+
+3.Draw a rectangular shape in the middle.
+
+4.Set the slot width to 18 mm and leave 11 mm thickness on both sides.
+
+
+
+
+
+Step 7: Cut the Middle Portion
+
+1.Click on Finish Sketch.
+
+2.Select the Extrude command.
+
+3.Select the rectangular portion.
+
+4.Choose Cut and remove the material through the full height, leaving 11 mm at the closed end.
+
+5.Click OK.
+
+
+
+
+
+
+Step 8: Create the Shaft
+
+1.Select the right-side face of the model.
+
+2.Create a new sketch and draw a circle at the centre.
+
+3.Set the circle diameter to 18 mm.
+
+
+
+
+Step 9: Extrude the Shaft
+
+1.Finish the sketch and select Extrude.
+
+2.Give an extrusion distance of 32 mm.
+
+3.Click OK to form the cylindrical shaft.
+
+
+
+
+
+
+
+Step 10: Complete the Model
+
+1.Check all the dimensions.
+
+2.Select the Isometric View to see the final 3D model.
+
+3.Save the completed design
+
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
